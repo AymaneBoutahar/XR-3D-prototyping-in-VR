@@ -1,0 +1,24 @@
+{
+  "name": "com.jeremiah-stevens.adaptive-hands",
+  "version": "1.0.0",
+  "displayName": "Adaptive Hands",
+  "description": "Adaptive Hands is a Unity package for VR to make hands respond naturally to the physical environment. Instead of the hands clipping through the environment and directly following the controller's location, this package provides a suite of features to allow hands to react to the space and be dynamically posed by the objects it interacts with.\n\nCore Features:\n* Dynamic Finger Posing: closes fingers until they make contact with an obstacle\n* Reactive Hands: fingers gradually relax as they get closer to a surface\n* Hand Follow: allows the hands to follow a target transform (ex: VR controller) until it is obstructed by a physical surface\n* Grab Integration: bridge for wiring XRI/grab system to hand pose changes\n* Controller Input: (optional) maps trigger and grip analog inputs to individual fingers",
+  "author": {
+    "name": "Jeremiah Stevens"
+  },
+  "keywords": [
+    "XR",
+    "hands",
+    "physics"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jeremiah-stevens/follow-hands.git"
+  },
+  "unity": "6000.0",
+  "dependencies": {
+    "com.unity.xr.interaction.toolkit": "3.0.0",
+    "com.unity.inputsystem": "1.19.0"
+  },
+  "licensesUrl": "https://github.com/jeremiah-stevens/adaptive-hands/blob/main/LICENSE"
+}
