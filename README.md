@@ -46,6 +46,7 @@ https://github.com/jeremiah-stevens/adaptive-hands
 
 Used for VR development in Unity.
 https://youtu.be/H8dWVlZKQu4
+https://youtu.be/IB-Jf7FdLGs?si=LqdnrAQFg0w1lazW
 
 Used for the enemy spawning system. (EnemySpawner)
 https://claude.ai/share/1175bb4f-e335-444d-a4aa-ce8ff0a27378
