@@ -3,6 +3,9 @@
 Used to rotate the VR menu towards the player. (MenuToggle)
 https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/quaternion/lookrotation
 
+Used to make sure certain components are present
+https://docs.unity.com/en-us/engine/6000.6/script-reference/unityengine/requirecomponent
+
 Used to show and hide UI panels. (UIPanelSwitcher)
 https://docs.unity3d.com/6000.0/Documentation/ScriptReference/GameObject.SetActive.html
 
