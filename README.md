@@ -1,3 +1,15 @@
+# Assets
+
+Used for building the environment and to apply logic to
+https://assetstore.unity.com/packages/3d/props/guns/modern-guns-handgun-129821
+https://assetstore.unity.com/packages/tools/game-toolkits/xr-interaction-toolkit-starter-kit-170222
+https://assetstore.unity.com/packages/3d/environments/backrooms-like-asset-pack-254543
+https://assetstore.unity.com/packages/3d/props/guns/low-poly-weapons-vol-1-151980
+
+Used for VR hand poses and finger movement. (HandButtonPose, AnimateHandOnInput)
+https://github.com/jeremiah-stevens/adaptive-hands
+
+
 # Sources
 
 Used to rotate the VR menu towards the player. (MenuToggle)
@@ -40,9 +52,6 @@ https://docs.unity3d.com/Packages/com.unity.ugui@2.6/manual/index.html
 
 Used for VR object interactions, including grabbing weapons and inserting magazines. (AmmoDisplay, GunShoot, MagazineDetach, MagazineSocketCheck, HideControllerOnGrab)
 https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@3.3/manual/index.html
-
-Used for VR hand poses and finger movement. (HandButtonPose, AnimateHandOnInput)
-https://github.com/jeremiah-stevens/adaptive-hands
 
 Used for VR development in Unity.
 https://youtu.be/H8dWVlZKQu4
